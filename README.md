@@ -1,3 +1,3 @@
-# AI-HM
+# AI-Harm-Map
 
-Visit our web page [AI Harm Map]()
+Visit our webpage: [AI Harm Map](https://basiralab.github.io/AI-HM/)
